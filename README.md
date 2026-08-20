@@ -73,7 +73,7 @@ If you use this code or dataset, please cite:
 
 ## License
 
-MIT — see `LICENSE`. (If this file isn't in the repo yet: GitHub → **Add file → Create new file** → name it `LICENSE` → GitHub will offer to auto-fill an MIT template.)
+MIT — see `LICENSE`.
 
 ## Contact
 
