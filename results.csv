@@ -1,0 +1,5 @@
+scheme,sf,fragments,wallClockCompletionSeconds
+ML-KEM-512,7,8,255.644
+ML-KEM-512,12,31,7889.9
+ML-KEM-1024,7,15,510.287
+ML-KEM-1024,12,62,16041.8
