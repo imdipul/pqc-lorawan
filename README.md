@@ -58,19 +58,6 @@ The resulting fragment counts (31/8 for ML-KEM-512, 62/15 for ML-KEM-1024, at SF
 
 Single end device–gateway link (no multi-device contention); ideal channel (stochastic packet loss left as future work); fixed data rate (ADR disabled); models the duty-cycle cost of one direction of the fragmented exchange rather than a full bidirectional round trip. See the paper's Discussion section for details.
 
-## Citing this work
-
-If you use this code or dataset, please cite:
-
-```bibtex
-@article{poudel2026pqclorawan,
-  author  = {Poudel, Dipul},
-  title   = {Beyond Idealized Fragmentation: Duty-Cycle-Limited Completion Time of Post-Quantum Handshakes over LoRaWAN},
-  journal = {[venue, once accepted]},
-  year    = {2026}
-}
-```
-
 ## License
 
 MIT — see `LICENSE`.
