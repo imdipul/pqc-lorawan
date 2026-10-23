@@ -2,7 +2,7 @@
 
 Simulation code and dataset for measuring the true wall-clock completion time of post-quantum (ML-KEM) handshakes over LoRaWAN under real EU868 duty-cycle enforcement — extending the idealized, duty-cycle-naive fragmentation model of Sakk et al. (2026), *Future Internet*, [10.3390/fi18060316](https://doi.org/10.3390/fi18060316).
 
-**Paper:** in preparation / submitted — link will be added here once available.
+**Paper:** https://doi.org/10.1109/LNET.2026.3745920
 
 ## Key finding
 
